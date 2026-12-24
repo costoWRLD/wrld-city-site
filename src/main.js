@@ -1,5 +1,4 @@
 import { startDrive } from "./drive.js";
-import { startSpeak } from "./speak.js";
 
 const { gsap, ScrollTrigger } = window;   // from /vendor
 gsap.registerPlugin(ScrollTrigger);
@@ -7,7 +6,6 @@ gsap.registerPlugin(ScrollTrigger);
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
-startSpeak($("#speak"), $$("[data-say]"));
 startDrive({ canvas: $("#drive"), pad: $$(".pad button"), score: $("#score"), section: $("#try") });
 playButtons();
 garage();
@@ -36,7 +34,8 @@ function hero() {
     .from(slab, { [wide ? "xPercent" : "yPercent"]: -100, duration: .8, stagger: .09 })
     .from(".hero__name", { xPercent: -40, opacity: 0, duration: .6 }, .35)
     .from([".hero__kind", ".hero__lead", ".hero__fact"], { y: 26, opacity: 0, duration: .45, stagger: .07 }, .5)
-    .from(".hero .play", { y: 30, duration: .5, ease: "back.out(3)" }, .25)   // moves, but is never hidden
+    // Moves, but is never hidden. Its CSS transition is off until it lands, or the two fight over it.
+    .fromTo(".hero .play", { y: 30, transition: "none" }, { y: 0, duration: .5, ease: "back.out(3)", clearProps: "transform,transition" }, .25)
     .from(".hero__van", { xPercent: 70, duration: 1.15, ease: "back.out(1.15)" }, .3);
 
   gsap.timeline({ scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } })
