@@ -7,7 +7,6 @@ Live at https://wrld-cityy.vercel.app
 - `index.html` holds every word on the page
 - `src/main.js` moves things with GSAP and ScrollTrigger
 - `src/drive.js` is the small driving game, on a map of the real city
-- `src/speak.js` reads each part out loud
 
 The pictures are made from the game's own city and cars.
 

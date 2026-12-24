@@ -46,18 +46,13 @@ h2 { font-size: var(--big); text-wrap: balance; }
 .line { display: inline-flex; align-items: center; min-height: 56px; font-weight: 800; text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 8px; transition: text-underline-offset .15s; }
 .line:hover { text-underline-offset: 4px; }
 
-/* ---------- Always there: name, play, listen ---------- */
+/* ---------- Always there: name, play ---------- */
 .bar { position: fixed; z-index: 40; inset: 0 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 12px var(--edge); pointer-events: none; }
 .bar > * { pointer-events: auto; visibility: hidden; opacity: 0; transform: translateY(-90px); transition: transform .3s, opacity .3s, visibility .3s; }
 .bar.on > * { visibility: visible; opacity: 1; transform: none; }
 .bar.on .play:hover { transform: translateY(-2px); }
 .bar.on .play:active { transform: translateY(5px); }
 .bar__name { padding: 10px 26px 12px 22px; font-size: 34px; text-decoration: none; color: var(--yellow); background: var(--ink); clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%); }
-.speak { position: fixed; z-index: 40; right: var(--edge); bottom: 22px; display: inline-flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 26px 0 20px; font-weight: 800; background: var(--white); border-radius: 32px; box-shadow: 0 5px 0 var(--ink), 0 0 0 4px var(--ink); transition: transform .12s, box-shadow .12s; }
-.speak svg { width: 32px; height: 32px; }
-.speak:hover { transform: translateY(-2px); }
-.speak:active { transform: translateY(5px); box-shadow: 0 0 0 var(--ink), 0 0 0 4px var(--ink); }
-.speak[aria-pressed="true"] { background: var(--cyan); }
 
 /* ---------- 1. Hero ---------- */
 .hero { --cut: 57vw; height: var(--h); min-height: 620px; overflow: hidden; background: #6FB9EA; }
@@ -194,11 +189,8 @@ kbd { flex: none; display: inline-grid; place-items: center; font: 900 1em/1 "So
   .hero__city img { object-position: 50% 100%; }
   .hero__van { inset: auto auto 15% -158%; width: 250%; max-width: none; height: auto; scale: none; }
   .play--big { min-height: 92px; }
-  .speak { top: 14px; right: 16px; bottom: auto; width: 56px; min-height: 56px; padding: 0; justify-content: center; border-radius: 50%; transition: right .3s, transform .12s, box-shadow .12s; }
-  .speak span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .bar { padding: 12px 16px; }
   .bar__name { padding: 10px 18px 12px 16px; font-size: 28px; }
-  body:has(.bar.on) .speak { right: 174px; }
   .purse { top: 200px; right: 12px; }
   .steps { top: 88px; left: 0; right: 0; }
   .step { width: 100%; padding: 16px 20px 20px; font-size: 50px; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 22px), 0 100%); }
