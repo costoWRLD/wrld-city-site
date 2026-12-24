@@ -2,6 +2,8 @@
 
 The landing page for [Wrld City](https://costowrld.github.io/wrld-city-play/), a driving game that runs in the browser.
 
+Live at https://wrld-cityy.vercel.app
+
 - `index.html` holds every word on the page
 - `src/main.js` moves things with GSAP and ScrollTrigger
 - `src/drive.js` is the small driving game, on a map of the real city
