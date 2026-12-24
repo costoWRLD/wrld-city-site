@@ -26,7 +26,7 @@ mm.add("(prefers-reduced-motion: reduce)", () => {
   return () => $(".trip").classList.remove("trip--still");
 });
 
-/* The yellow panel slams in, then the van pulls up. Scrolling away, the van drives off. */
+/* The yellow panel slams in, then the car pulls up. Scrolling away, the car drives off. */
 function hero() {
   const slab = [".hero__bands i:nth-child(1)", ".hero__bands i:nth-child(2)", ".hero__slab"];
   const wide = !matchMedia("(max-width: 760px), (max-width: 1100px) and (orientation: portrait)").matches;
@@ -36,11 +36,11 @@ function hero() {
     .from([".hero__kind", ".hero__lead", ".hero__fact"], { y: 26, opacity: 0, duration: .45, stagger: .07 }, .5)
     // Moves, but is never hidden. Its CSS transition is off until it lands, or the two fight over it.
     .fromTo(".hero .play", { y: 30, transition: "none" }, { y: 0, duration: .5, ease: "back.out(3)", clearProps: "transform,transition" }, .25)
-    .from(".hero__van", { xPercent: 70, duration: 1.15, ease: "back.out(1.15)" }, .3);
+    .from(".hero__car", { xPercent: 70, duration: 1.15, ease: "back.out(1.15)" }, .3);
 
   gsap.timeline({ scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } })
     .to(".hero__city img", { scale: 1.16, ease: "none" }, 0)
-    .to(".hero__van", { x: () => innerWidth * .55, ease: "power1.in", immediateRender: false }, 0);
+    .to(".hero__car", { x: () => innerWidth * .55, ease: "power1.in", immediateRender: false }, 0);
 }
 
 /* One delivery, driven by the scroll wheel: van, bread, three rings, money. */
