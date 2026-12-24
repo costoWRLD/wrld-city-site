@@ -35,7 +35,8 @@ function hero() {
   gsap.timeline({ defaults: { ease: "power4.out" } })
     .from(slab, { [wide ? "xPercent" : "yPercent"]: -100, duration: .8, stagger: .09 })
     .from(".hero__name", { xPercent: -40, opacity: 0, duration: .6 }, .35)
-    .from([".hero__kind", ".hero__lead", ".hero .play", ".hero__fact"], { y: 26, opacity: 0, duration: .45, stagger: .07 }, .55)
+    .from([".hero__kind", ".hero__lead", ".hero__fact"], { y: 26, opacity: 0, duration: .45, stagger: .07 }, .5)
+    .from(".hero .play", { y: 30, duration: .5, ease: "back.out(3)" }, .25)   // moves, but is never hidden
     .from(".hero__van", { xPercent: 70, duration: 1.15, ease: "back.out(1.15)" }, .3);
 
   gsap.timeline({ scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: true } })
