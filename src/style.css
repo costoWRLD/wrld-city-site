@@ -25,6 +25,7 @@ h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img, svg { display: block; max-width: 100%; }
 img { height: auto; }
+[hidden] { display: none !important; }
 button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
 a { color: inherit; }
 section { position: relative; }
@@ -53,7 +54,6 @@ h2 { font-size: var(--big); text-wrap: balance; }
 .bar.on .play:active { transform: translateY(5px); }
 .bar__name { padding: 10px 26px 12px 22px; font-size: 34px; text-decoration: none; color: var(--yellow); background: var(--ink); clip-path: polygon(14px 0, 100% 0, calc(100% - 14px) 100%, 0 100%); }
 .speak { position: fixed; z-index: 40; right: var(--edge); bottom: 22px; display: inline-flex; align-items: center; gap: 12px; min-height: 64px; padding: 0 26px 0 20px; font-weight: 800; background: var(--white); border-radius: 32px; box-shadow: 0 5px 0 var(--ink), 0 0 0 4px var(--ink); transition: transform .12s, box-shadow .12s; }
-.speak[hidden] { display: none; }
 .speak svg { width: 32px; height: 32px; }
 .speak:hover { transform: translateY(-2px); }
 .speak:active { transform: translateY(5px); box-shadow: 0 0 0 var(--ink), 0 0 0 4px var(--ink); }
@@ -129,8 +129,9 @@ kbd { flex: none; display: inline-grid; place-items: center; font: 900 1em/1 "So
 .garage__words { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 48px; }
 .garage__words p { max-width: 17em; }
 .garage__floor { position: absolute; inset: 58% 0 0; background: rgb(25 15 54 / .16); clip-path: polygon(0 60px, 100% 0, 100% 100%, 0 100%); }
-.garage__stage { position: relative; min-height: 240px; }
-.garage__stage img { position: absolute; left: 50%; bottom: 0; translate: -50% 4%; height: 112%; width: auto; max-width: min(100%, 1000px); object-fit: contain; object-position: 50% 100%; }
+.garage__stage { position: relative; min-height: 240px; margin-top: 14px; }
+.garage__stage::after { content: ""; position: absolute; left: 50%; bottom: -2%; width: min(62%, 660px); height: 11%; translate: -50% 0; background: radial-gradient(closest-side, rgb(25 15 54 / .5), transparent); }
+.garage__stage img { position: absolute; z-index: 1; left: 50%; bottom: 0; translate: -50% 0; height: 100%; width: auto; max-width: min(100%, 1000px); object-fit: contain; object-position: 50% 100%; }
 .garage__pick { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: center; gap: clamp(10px, 1.5vw, 24px); margin-top: 26px; }
 .garage__pick button { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 10px 24px 14px 18px; text-align: left; background: var(--white); border-radius: 18px; box-shadow: 0 7px 0 var(--ink); transition: transform .12s, box-shadow .12s, background-color .15s; }
 .garage__pick img { grid-column: 1 / -1; width: 72%; margin: 0 auto -4px; }
@@ -144,7 +145,7 @@ kbd { flex: none; display: inline-grid; place-items: center; font: 900 1em/1 "So
 /* ---------- 5. Two ways ---------- */
 .ways { min-height: var(--h); display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; background: var(--yellow); overflow: hidden; }
 .ways > h2 { grid-column: 1 / -1; padding: 104px var(--edge) 40px; }
-.way { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 30px; padding: 48px var(--edge) 110px; }
+.way { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 30px; padding: clamp(48px, 9svh, 96px) var(--edge) 110px; }
 .way h3 { font-size: clamp(38px, 3.8vw, 64px); font-weight: 900; line-height: 1; }
 .way ul { display: grid; gap: 14px; font-size: clamp(23px, 2vw, 32px); }
 .way li { display: grid; grid-template-columns: 44px 1fr; align-items: center; gap: 16px; }
