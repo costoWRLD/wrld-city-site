@@ -11,7 +11,7 @@ const load = src => { const i = new Image(); i.src = src; return i; };
 
 export function startDrive({ canvas, pad, score, section }) {
   const pen = canvas.getContext("2d");
-  const map = load("/img/map.webp"), vanArt = load("/img/van-top.webp");
+  const map = load("/img/map.webp"), vanArt = load("/img/van-top.webp?v=2");
   const held = new Set();
   const van = { x: -500, y: -170, turn: -Math.PI / 2, speed: 0 };   // facing west
   let stop = 0, credits = 0, seen = false, last = 0, frame = 0, flash = 0, spin = 0;

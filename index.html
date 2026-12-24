@@ -9,14 +9,14 @@
   <meta property="og:title" content="Wrld City, a driving game">
   <meta property="og:description" content="Drive a van, deliver bread and earn credits. Free, in your browser.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://wrld-cityy.vercel.app/img/share.jpg">
+  <meta property="og:image" content="https://wrld-cityy.vercel.app/img/share.jpg?v=2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://wrld-cityy.vercel.app/">
   <link rel="canonical" href="https://wrld-cityy.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="/img/hero.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="/img/hero.webp?v=2" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="/fonts/title.woff2" crossorigin>
   <link rel="stylesheet" href="/src/style.css">
 </head>
@@ -39,8 +39,8 @@
 
     <section class="hero" id="top">
       <picture class="hero__city">
-        <source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="/img/hero-tall.webp">
-        <img src="/img/hero.webp" width="2400" height="1350" alt="A sunny street between tall towers in Wrld City">
+        <source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="/img/hero-tall.webp?v=2">
+        <img src="/img/hero.webp?v=2" width="2400" height="1350" alt="A sunny street between tall towers in Wrld City">
       </picture>
       <div class="hero__bands" aria-hidden="true"><i></i><i></i></div>
       <div class="hero__slab" aria-hidden="true"></div>
@@ -50,7 +50,7 @@
         <a class="play play--big" data-play href="https://costowrld.github.io/wrld-city-play/"><svg><use href="#i-play"/></svg>Play</a>
         <p class="hero__fact">Free. Opens in your browser.</p>
       </div>
-      <img class="hero__van" src="/img/herovan.webp" width="2400" height="1350" alt="Your white van">
+      <img class="hero__van" src="/img/herovan.webp?v=2" width="2400" height="1350" alt="Your white van">
     </section>
 
     <section class="trip" id="how" aria-labelledby="how-title">
@@ -66,7 +66,7 @@
           <div class="ring" data-at="r2"><b>2</b></div>
           <div class="ring" data-at="r3"><b>3</b></div>
         </div>
-        <img class="trip__van" src="/img/van-side.webp" width="1000" height="560" alt="">
+        <img class="trip__van" src="/img/van-side.webp?v=2" width="1000" height="560" alt="">
         <svg class="trip__load" aria-hidden="true"><use href="#i-bread"/></svg>
 
         <ol class="steps">
@@ -104,12 +104,12 @@
       </div>
       <div class="garage__floor" aria-hidden="true"></div>
       <div class="garage__stage" aria-live="polite">
-        <img data-car="van" src="/img/car-van.webp" width="1400" height="800" alt="White starter van">
+        <img data-car="van" src="/img/car-van.webp?v=2" width="1400" height="800" alt="White starter van">
         <img data-car="hatch" src="/img/car-hatch.webp" width="1400" height="800" alt="Blue hatch" hidden>
         <img data-car="muscle" src="/img/car-muscle.webp" width="1400" height="800" alt="Red muscle car" hidden>
       </div>
       <div class="garage__pick" role="group" aria-label="Choose a car">
-        <button type="button" data-pick="van" aria-pressed="true"><img src="/img/car-van.webp" alt="" width="1400" height="800"><strong>Van</strong><em>Free</em></button>
+        <button type="button" data-pick="van" aria-pressed="true"><img src="/img/car-van.webp?v=2" alt="" width="1400" height="800"><strong>Van</strong><em>Free</em></button>
         <button type="button" data-pick="hatch" aria-pressed="false"><img src="/img/car-hatch.webp" alt="" width="1400" height="800" loading="lazy"><strong>Hatch</strong><em><svg><use href="#i-coin"/></svg>600</em></button>
         <button type="button" data-pick="muscle" aria-pressed="false"><img src="/img/car-muscle.webp" alt="" width="1400" height="800" loading="lazy"><strong>Muscle</strong><em><svg><use href="#i-coin"/></svg>2,500</em></button>
       </div>
