@@ -1,8 +1,7 @@
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { startDrive } from "./drive.js";
 import { startSpeak } from "./speak.js";
 
+const { gsap, ScrollTrigger } = window;   // from /vendor
 gsap.registerPlugin(ScrollTrigger);
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -32,7 +31,7 @@ mm.add("(prefers-reduced-motion: reduce)", () => {
 /* The yellow panel slams in, then the van pulls up. Scrolling away, the van drives off. */
 function hero() {
   const slab = [".hero__bands i:nth-child(1)", ".hero__bands i:nth-child(2)", ".hero__slab"];
-  const wide = matchMedia("(min-width: 761px)").matches;
+  const wide = !matchMedia("(max-width: 760px), (max-width: 1100px) and (orientation: portrait)").matches;
   gsap.timeline({ defaults: { ease: "power4.out" } })
     .from(slab, { [wide ? "xPercent" : "yPercent"]: -100, duration: .8, stagger: .09 })
     .from(".hero__name", { xPercent: -40, opacity: 0, duration: .6 }, .35)

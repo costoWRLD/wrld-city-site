@@ -9,8 +9,8 @@ The landing page for [Wrld City](https://costowrld.github.io/wrld-city-play/), a
 
 The pictures are made from the game's own city and cars.
 
+It is plain HTML, CSS and JavaScript, so there is nothing to build. GSAP is in `vendor`, the fonts (SIL Open Font Licence) are in `fonts`.
+
 ```
-npm install
-npm run dev
-npm run build
+python -m http.server
 ```

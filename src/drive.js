@@ -1,5 +1,5 @@
 /* A small taste of the game: the same van on the real city map, seen from above. */
-import roads from "./roads.json";
+import { roads } from "./roads.js";
 
 const LEFT = -626, TOP = -159;            // the map picture's corner, in metres
 const WIDE = 160, HIGH = 120;

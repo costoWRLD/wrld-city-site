@@ -1,5 +1,5 @@
-@font-face { font-family: "Sofia Sans Extra Condensed"; font-style: italic; font-weight: 900; font-display: swap; src: url("@fontsource/sofia-sans-extra-condensed/files/sofia-sans-extra-condensed-latin-900-italic.woff2") format("woff2"); }
-@font-face { font-family: "Sofia Sans"; font-style: normal; font-weight: 1 1000; font-display: swap; src: url("@fontsource-variable/sofia-sans/files/sofia-sans-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sofia Sans Extra Condensed"; font-style: italic; font-weight: 900; font-display: swap; src: url("/fonts/title.woff2") format("woff2"); }
+@font-face { font-family: "Sofia Sans"; font-style: normal; font-weight: 1 1000; font-display: swap; src: url("/fonts/text.woff2") format("woff2"); }
 
 /* The game's own colours. Green always means go. */
 :root {
@@ -177,7 +177,8 @@ kbd { flex: none; display: inline-grid; place-items: center; font: 900 1em/1 "So
 .phone .line { margin-top: 18px; }
 .phone__close { position: absolute; right: 8px; top: 4px; width: 56px; height: 56px; font-size: 40px; line-height: 1; }
 
-@media (max-width: 760px) {
+/* Phones, and tablets held upright */
+@media (max-width: 760px), (max-width: 1100px) and (orientation: portrait) {
   :root { --big: clamp(58px, 17vw, 92px); --text: 22px; }
   .hero { --cut: 100vw; }
   .hero__slab { clip-path: polygon(0 0, 100% 0, 100% 50%, 0 calc(50% + 100vw * var(--lean))); }
