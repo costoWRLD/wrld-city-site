@@ -23,7 +23,7 @@
     <symbol id="i-speak" viewBox="0 0 32 32"><path d="M4 12v8h5l8 7V5l-8 7z" fill="currentColor"/><path d="M21 11a7 7 0 0 1 0 10M24.5 7a12.5 12.5 0 0 1 0 18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
     <symbol id="i-stop" viewBox="0 0 32 32"><rect x="7" y="7" width="18" height="18" rx="2" fill="currentColor"/></symbol>
     <symbol id="i-bread" viewBox="0 0 64 48"><path d="M6 22C2 10 14 4 32 4s30 6 26 18l-2 2v16a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4V24z" fill="#F2A541" stroke="#190F36" stroke-width="4" stroke-linejoin="round"/><path d="M22 13l-5 9M34 12l-5 10M46 13l-5 9" stroke="#190F36" stroke-width="4" stroke-linecap="round"/></symbol>
-    <symbol id="i-coin" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#FFC629" stroke="#190F36" stroke-width="4"/><path d="M29 16h-7a5 5 0 0 0 0 9h4a5 5 0 0 1 0 9h-8M24 12v24" fill="none" stroke="#190F36" stroke-width="4" stroke-linecap="round" transform="translate(0 -1)"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="#FFC629" stroke="#190F36" stroke-width="4"/><circle cx="24" cy="24" r="11.5" fill="#FFE08A" stroke="#D98E12" stroke-width="4"/></symbol>
   </svg>
 
   <header class="bar" id="bar">
@@ -32,7 +32,7 @@
   </header>
 
   <button class="speak" id="speak" type="button" hidden aria-pressed="false">
-    <svg><use href="#i-speak"/></svg><span>Listen</span>
+    <svg aria-hidden="true"><use href="#i-speak"/></svg><span>Listen</span>
   </button>
 
   <main id="main">

@@ -86,7 +86,7 @@ export function startDrive({ canvas, pad, score, section }) {
     label(bread ? "" : String(stop), sx, sy, zoom);
     if (bread) loaf(sx, sy, zoom * .085);
 
-    const [vx, vy] = at(van.x, van.y), size = 8 * 1.5 * zoom;
+    const [vx, vy] = at(van.x, van.y), size = 8 * 1.9 * zoom;
     pen.save(); pen.translate(vx, vy); pen.rotate(van.turn);
     if (vanArt.complete && vanArt.naturalWidth) pen.drawImage(vanArt, -size / 2, -size / 2, size, size);
     pen.restore();
@@ -94,7 +94,7 @@ export function startDrive({ canvas, pad, score, section }) {
     // A big arrow round the van always points to the next stop.
     const a = Math.atan2(sy - vy, sx - vx);
     if (Math.hypot(sx - vx, sy - vy) > r * 1.7) {
-      pen.save(); pen.translate(vx, vy); pen.rotate(a); pen.translate(zoom * 6.6 + 5 * Math.sin(spin * 6), 0);
+      pen.save(); pen.translate(vx, vy); pen.rotate(a); pen.translate(zoom * 7.4 + 5 * Math.sin(spin * 6), 0);
       pen.beginPath(); pen.moveTo(24, 0); pen.lineTo(-12, 22); pen.lineTo(-3, 0); pen.lineTo(-12, -22); pen.closePath();
       pen.lineWidth = 9; pen.lineJoin = "round"; pen.strokeStyle = "#190F36"; pen.stroke(); pen.fillStyle = colour; pen.fill(); pen.restore();
     }

@@ -104,7 +104,7 @@ function trip() {
 
 /* Pick a car: the old one drives out, the new one drives in, and the wall takes its colour. */
 function garage() {
-  const paint = { van: "#36D66B", hatch: "#FFC629", muscle: "#4FD3E6" };
+  const paint = { van: "#4FD3E6", hatch: "#FF5A3C", muscle: "#FFC629" };
   const el = $(".garage"), cars = $$("[data-car]"), picks = $$("[data-pick]");
   let now = "van";
   picks.forEach(b => b.addEventListener("click", () => {
